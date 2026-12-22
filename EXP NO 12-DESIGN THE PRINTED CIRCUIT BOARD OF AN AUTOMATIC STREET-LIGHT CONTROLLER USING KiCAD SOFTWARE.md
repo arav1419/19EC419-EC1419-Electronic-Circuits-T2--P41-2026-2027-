@@ -9,8 +9,16 @@
 
 ## Kicad circuit diagram
 
+<img width="1002" height="1280" alt="WhatsApp Image 2026-12-22 at 10 27 35 AM" src="https://github.com/user-attachments/assets/0630b4b5-4c3f-4ce8-9174-9eb6812b6085" />
+
+<img width="975" height="1280" alt="WhatsApp Image 2026-12-22 at 10 27 36 AM" src="https://github.com/user-attachments/assets/7eab2dab-3dcc-4422-aacf-8ced1c9dc716" />
+
 ## PCB layout view
 
-## PCB 3D view
+<img width="849" height="1280" alt="WhatsApp Image 2026-12-22 at 10 27 36 AM (1)" src="https://github.com/user-attachments/assets/2c9f0f6d-7b2e-49a8-99af-983adba40e5b" />
+
+
 
 ## result
+
+<img width="820" height="1280" alt="WhatsApp Image 2026-12-22 at 10 27 36 AM (2)" src="https://github.com/user-attachments/assets/7a841e80-4968-4bc2-8810-8aa3edf43d36" />
