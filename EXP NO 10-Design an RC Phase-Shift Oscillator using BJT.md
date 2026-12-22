@@ -7,11 +7,15 @@
 <img width="716" height="620" alt="image" src="https://github.com/user-attachments/assets/5516ee22-0e46-4a33-8922-a74538cc7b72" />
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
+<img width="1034" height="1280" alt="WhatsApp Image 2026-12-22 at 10 19 19 AM" src="https://github.com/user-attachments/assets/284a316d-4beb-4d93-9f83-760fcf6b3e77" />
+<img width="820" height="1280" alt="WhatsApp Image 2026-12-22 at 10 19 19 AM (1)" src="https://github.com/user-attachments/assets/660b2169-f458-4a8b-80f1-a9f0bbe278ab" />
 
 ## tabulation
+<img width="897" height="1280" alt="WhatsApp Image 2026-12-22 at 10 19 20 AM" src="https://github.com/user-attachments/assets/dce5f6e9-ca03-44ea-ab22-11eb1006e3b7" />
 
 ## output graph sheet
+<img width="913" height="1280" alt="WhatsApp Image 2026-12-22 at 10 19 20 AM (1)" src="https://github.com/user-attachments/assets/19ed59bb-be72-4463-a291-da6acd3b9a96" />
 
-## calculation
 
 ## result
+<img width="837" height="1280" alt="WhatsApp Image 2026-12-22 at 10 19 21 AM" src="https://github.com/user-attachments/assets/3aa2b7d9-e685-43a5-86cd-dc7beaa57fcf" />
