@@ -6,7 +6,9 @@
 
 
 ## LT spice circuit diagram
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-22 at 9 47 05 AM" src="https://github.com/user-attachments/assets/cc8974a2-1f88-4ecf-8633-3513b328b330" />
 
-## output graph
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-22 at 9 47 05 AM (1)" src="https://github.com/user-attachments/assets/cebed3e2-1680-4599-86c6-1674a963dd96" />
 
-## result
+<img width="822" height="1280" alt="WhatsApp Image 2026-12-22 at 9 47 10 AM" src="https://github.com/user-attachments/assets/eff91fe3-7aac-4ab1-9ecf-ead77f025512" />
+<img width="924" height="1280" alt="WhatsApp Image 2026-12-22 at 9 47 11 AM" src="https://github.com/user-attachments/assets/300319e7-29cf-4dc0-a906-5e80546688ff" />
