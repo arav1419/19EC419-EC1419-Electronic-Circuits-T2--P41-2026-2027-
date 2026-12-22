@@ -8,8 +8,8 @@
 <img width="622" height="172" alt="image" src="https://github.com/user-attachments/assets/d4958804-9629-445e-8652-f26394783512" />
 
 
-## Kicad circuit diagram
+<img width="942" height="1280" alt="WhatsApp Image 2026-12-22 at 9 56 24 AM" src="https://github.com/user-attachments/assets/68e1db38-bd97-41c8-a042-09ebfd6a58d9" />
 
-## output waveform
-
-## result
+<img width="904" height="1280" alt="WhatsApp Image 2026-12-22 at 9 56 24 AM (1)" src="https://github.com/user-attachments/assets/f551962d-92f6-4955-9da4-65201e13fa25" />
+<img width="894" height="1280" alt="WhatsApp Image 2026-12-22 at 9 56 25 AM" src="https://github.com/user-attachments/assets/e23d003c-4482-4973-b67c-ecd7e29b6769" />
+<img width="1243" height="1600" alt="WhatsApp Image 2026-12-22 at 9 56 25 AM (1)" src="https://github.com/user-attachments/assets/86670f01-d2fa-4481-bc52-1f6c94eb3169" />
