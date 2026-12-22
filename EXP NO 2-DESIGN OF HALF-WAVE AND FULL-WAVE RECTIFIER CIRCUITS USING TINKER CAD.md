@@ -8,9 +8,11 @@
 
 
 ## tinker cad circuit diagram
+<img width="792" height="1280" alt="WhatsApp Image 2026-12-22 at 9 39 39 AM" src="https://github.com/user-attachments/assets/6f938224-9cfb-449a-9fee-cd6a669d0ea7" />
+<img width="761" height="1280" alt="WhatsApp Image 2026-12-22 at 9 39 39 AM (1)" src="https://github.com/user-attachments/assets/e8e82ad5-290b-42d4-a2de-041611bd28cc" />
 
-## ripple factor calculation
-
-## output graph
-
-## result
+<img width="798" height="1280" alt="WhatsApp Image 2026-12-22 at 9 39 41 AM" src="https://github.com/user-attachments/assets/d2a3f127-0ded-4b44-9322-d817450daf43" />
+<img width="770" height="1280" alt="WhatsApp Image 2026-12-22 at 9 39 41 AM (1)" src="https://github.com/user-attachments/assets/976c999a-84a2-4b51-bea6-17218095d42e" />
+<img width="744" height="1280" alt="WhatsApp Image 2026-12-22 at 9 39 42 AM" src="https://github.com/user-attachments/assets/7ee9fc2c-4ec4-4cb5-bc5b-4ec4599a11ce" />
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-22 at 9 39 43 AM" src="https://github.com/user-attachments/assets/69031cda-9fb7-4c04-8137-0f178164cb49" />
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-22 at 9 39 43 AM (1)" src="https://github.com/user-attachments/assets/0553e3c1-d73f-4ea5-ad40-ce6e855cf0e5" />
