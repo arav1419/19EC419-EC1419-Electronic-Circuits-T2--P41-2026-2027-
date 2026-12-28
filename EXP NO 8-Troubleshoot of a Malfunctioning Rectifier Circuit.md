@@ -7,7 +7,10 @@
 
 
 ## tabulation
+<img width="1040" height="780" alt="image" src="https://github.com/user-attachments/assets/63a1f6eb-cdb0-4437-b1b1-85c2b83ff16b" />
 
 ## attach graph sheet
+<img width="780" height="1040" alt="image" src="https://github.com/user-attachments/assets/03f804a2-057d-4d70-b9be-4868ac508e1e" />
 
 ## result
+<img width="780" height="1040" alt="image" src="https://github.com/user-attachments/assets/f232f23f-575f-45be-864e-7aee19740f8e" />
