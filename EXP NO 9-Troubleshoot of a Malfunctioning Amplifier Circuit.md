@@ -8,7 +8,11 @@
 
 
 ## Tabulation
+<img width="804" height="1280" alt="image" src="https://github.com/user-attachments/assets/c62445e4-d96c-4add-9f9e-e9b7c8782b78" />
+<img width="1064" height="1280" alt="image" src="https://github.com/user-attachments/assets/ece1aa12-195a-4a68-9e06-b4574c21c364" />
 
 ## attach semilog graph
+<img width="853" height="1280" alt="image" src="https://github.com/user-attachments/assets/476a2658-aaf0-472f-8b1a-bac864e8bbda" />
 
 ## result
+<img width="836" height="1280" alt="image" src="https://github.com/user-attachments/assets/27906d80-758b-4712-ac84-6be1a12ac8f4" />
