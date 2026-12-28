@@ -9,9 +9,14 @@
 
 
 ## tabulation
+<img width="820" height="1280" alt="image" src="https://github.com/user-attachments/assets/a79b278b-f557-4884-8e10-9bf5704d7b49" />
+<img width="1034" height="1280" alt="image" src="https://github.com/user-attachments/assets/f26da4bf-970d-402b-820f-877ec8bc61f1" />
 
 ## output graph sheet
+<img width="913" height="1280" alt="image" src="https://github.com/user-attachments/assets/4cec3521-1fda-4052-a743-821ba2f209f2" />
 
 ## calculation
+<img width="897" height="1280" alt="image" src="https://github.com/user-attachments/assets/c84405d5-2697-4afc-abe5-3065867009e8" />
 
 ## result
+<img width="837" height="1280" alt="image" src="https://github.com/user-attachments/assets/bdf93e9a-3f39-41e3-a68d-0c89890ddddc" />
